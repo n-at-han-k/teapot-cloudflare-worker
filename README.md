@@ -1,5 +1,7 @@
 # 🫖 I'm a Teapot Worker
 
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/n-at-han-k/teapot-cloudflare-worker)
+
 [![Status: Short and Stout](https://img.shields.io/badge/status-short_and_stout-yellow)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/418)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Deploy with Wrangler](https://img.shields.io/badge/deploy-wrangler-brightgreen)](#deployment)
